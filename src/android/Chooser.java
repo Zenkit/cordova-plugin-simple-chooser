@@ -37,7 +37,7 @@ public class Chooser extends CordovaPlugin {
 			}
 		}
 
-		return "File";
+		return null;
 	}
 
 
