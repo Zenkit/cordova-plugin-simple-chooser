@@ -1,4 +1,4 @@
-package com.cyph.cordova;
+package com.zenkit.cordova;
 
 import android.app.Activity;
 import android.content.ContentResolver;

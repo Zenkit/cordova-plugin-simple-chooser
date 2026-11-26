@@ -1,12 +1,16 @@
-# Chooser
+# Simple Chooser
 
 ## Overview
 
-File chooser plugin for Cordova.
+A simple file chooser plugin for Cordova.
+
+Based on [`cordova-plugin-chooser`](https://github.com/cyph/cordova-plugin-chooser).
 
 Install with Cordova CLI:
 
-	$ cordova plugin add cordova-plugin-chooser
+```sh
+cordova plugin add https://github.com/zenkit/cordova-plugin-simple-chooser
+```
 
 Supported Platforms:
 
