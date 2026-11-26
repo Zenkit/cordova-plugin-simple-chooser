@@ -41,11 +41,6 @@ module.exports = {
         return new Promise(function (resolve, reject) {
             cordova.exec(
                 function (json) {
-                    if (json === 'RESULT_CANCELED') {
-                        resolve();
-                        return;
-                    }
-
                     try {
                         var o = JSON.parse(json);
                         var base64Data = o.data.replace(/[^A-Za-z0-9\+\/]/g, '');

@@ -164,12 +164,12 @@ extension Chooser : UIDocumentPickerDelegate {
 	}
 
 	func documentPickerWasCancelled (_ controller: UIDocumentPickerViewController) {
-		self.send("RESULT_CANCELED")
+		self.sendError("No File Selected")
 	}
 }
 
 extension Chooser : UIAdaptivePresentationControllerDelegate {
     func presentationControllerDidDismiss(_ presentationController: UIPresentationController) {
-        self.send("RESULT_CANCELED")
+        self.sendError("No File Selected")
     }
 }

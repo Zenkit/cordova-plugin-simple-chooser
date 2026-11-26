@@ -136,7 +136,7 @@ public class Chooser extends CordovaPlugin {
 					}
 				}
 				else if (resultCode == Activity.RESULT_CANCELED) {
-					this.callback.success("RESULT_CANCELED");
+					this.callback.error("No File selected.");
 				}
 				else {
 					this.callback.error(resultCode);
